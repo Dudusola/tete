@@ -20777,3 +20777,8 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401909334,2026-11-28,2026-11-28 02:30,2027,2,Utah Jazz,Denver Nuggets,26,7,107,120,A,REG,107,120,0
 401909335,2026-11-28,2026-11-28 02:30,2027,2,LA Clippers,New Orleans Pelicans,12,3,104,105,A,REG,104,105,0
 401909336,2026-11-28,2026-11-28 02:30,2027,2,Portland Trail Blazers,Golden State Warriors,22,9,116,94,H,REG,116,94,0
+401910046,2026-11-28,2026-11-28 22:00,2027,2,Washington Wizards,Orlando Magic,27,19,91,116,A,REG,91,116,0
+401910047,2026-11-28,2026-11-28 23:00,2027,2,Charlotte Hornets,Brooklyn Nets,30,17,116,118,A,REG,116,118,0
+401910048,2026-11-29,2026-11-29 01:00,2027,2,Chicago Bulls,Indiana Pacers,4,11,108,107,H,REG,108,107,0
+401910049,2026-11-29,2026-11-29 01:00,2027,2,Milwaukee Bucks,Oklahoma City Thunder,15,25,119,111,H,REG,119,111,0
+401910050,2026-11-29,2026-11-29 01:30,2027,2,Houston Rockets,Philadelphia 76ers,10,20,131,93,H,REG,131,93,0

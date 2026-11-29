@@ -20992,3 +20992,16 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401892807,2026-11-28,2026-11-28 00:30,2027,2,New York Islanders,Winnipeg Jets,12,28,1,3,A,REG,1,3,0
 401892808,2026-11-28,2026-11-28 01:00,2027,2,Buffalo Sabres,Pittsburgh Penguins,2,16,3,6,A,REG,3,6,0
 401892809,2026-11-28,2026-11-28 01:00,2027,2,Edmonton Oilers,Seattle Kraken,6,124292,2,4,A,REG,2,4,0
+401892810,2026-11-28,2026-11-28 21:00,2027,2,Vegas Golden Knights,Montreal Canadiens,37,10,6,2,H,REG,6,2,0
+401892811,2026-11-28,2026-11-28 23:00,2027,2,Florida Panthers,Tampa Bay Lightning,26,20,1,2,A,,,,0
+401892812,2026-11-29,2026-11-29 00:00,2027,2,Detroit Red Wings,Nashville Predators,5,27,2,3,A,REG,2,3,0
+401892813,2026-11-29,2026-11-29 00:00,2027,2,New Jersey Devils,Winnipeg Jets,11,28,2,1,H,REG,2,1,0
+401892814,2026-11-29,2026-11-29 00:00,2027,2,New York Rangers,Calgary Flames,13,3,1,0,H,REG,1,0,0
+401892815,2026-11-29,2026-11-29 00:00,2027,2,Pittsburgh Penguins,Toronto Maple Leafs,16,21,3,2,H,OT,2,2,0
+401892816,2026-11-29,2026-11-29 00:00,2027,2,Carolina Hurricanes,Ottawa Senators,7,14,3,2,H,REG,3,2,0
+401892817,2026-11-29,2026-11-29 00:00,2027,2,St. Louis Blues,Washington Capitals,19,23,1,4,A,REG,1,4,0
+401892818,2026-11-29,2026-11-29 00:30,2027,2,Philadelphia Flyers,New York Islanders,15,12,1,2,A,REG,1,2,0
+401892819,2026-11-29,2026-11-29 01:00,2027,2,Dallas Stars,Utah Mammoth,9,129764,7,4,H,REG,7,4,0
+401892820,2026-11-29,2026-11-29 02:00,2027,2,Colorado Avalanche,San Jose Sharks,17,18,6,3,H,REG,6,3,0
+401892821,2026-11-29,2026-11-29 02:00,2027,2,Los Angeles Kings,Anaheim Ducks,8,25,5,4,H,REG,5,4,0
+401892822,2026-11-29,2026-11-29 03:00,2027,2,Seattle Kraken,Edmonton Oilers,124292,6,2,3,A,OT,2,2,0
