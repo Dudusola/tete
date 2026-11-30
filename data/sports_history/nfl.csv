@@ -4530,3 +4530,13 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401873081,2026-11-26,2026-11-26 18:00,2026,2,Detroit Lions,Chicago Bears,8,3,35,39,A,REG,35,39,0
 401873082,2026-11-27,2026-11-27 01:20,2026,2,Buffalo Bills,Kansas City Chiefs,2,12,13,10,H,REG,13,10,0
 401873083,2026-11-27,2026-11-27 20:00,2026,2,Pittsburgh Steelers,Denver Broncos,23,7,27,5,H,REG,27,5,0
+401873084,2026-11-29,2026-11-29 18:00,2026,2,Minnesota Vikings,Atlanta Falcons,16,1,28,14,H,REG,28,14,0
+401873085,2026-11-29,2026-11-29 18:00,2026,2,Houston Texans,Baltimore Ravens,34,33,26,23,H,OT,23,23,0
+401873087,2026-11-29,2026-11-29 18:00,2026,2,Cincinnati Bengals,New Orleans Saints,4,18,19,9,H,REG,19,9,0
+401873088,2026-11-29,2026-11-29 18:00,2026,2,Indianapolis Colts,New York Giants,11,19,30,34,A,REG,30,34,0
+401873089,2026-11-29,2026-11-29 18:00,2026,2,Miami Dolphins,New York Jets,15,20,12,23,A,REG,12,23,0
+401873090,2026-11-29,2026-11-29 18:00,2026,2,Jacksonville Jaguars,Tennessee Titans,30,10,37,20,H,REG,37,20,0
+401873091,2026-11-29,2026-11-29 21:25,2026,2,San Francisco 49ers,Seattle Seahawks,25,26,20,17,H,REG,20,17,0
+401873092,2026-11-29,2026-11-29 21:25,2026,2,Arizona Cardinals,Washington Commanders,22,28,17,27,A,REG,17,27,0
+401873093,2026-11-29,2026-11-29 21:05,2026,2,Los Angeles Chargers,New England Patriots,24,17,10,35,A,REG,10,35,0
+401873086,2026-11-30,2026-11-30 01:20,2026,2,Cleveland Browns,Las Vegas Raiders,5,13,13,16,A,REG,13,16,0
