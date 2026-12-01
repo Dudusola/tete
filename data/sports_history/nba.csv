@@ -20792,3 +20792,10 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401910058,2026-11-29,2026-11-29 23:00,2027,2,Portland Trail Blazers,New Orleans Pelicans,22,3,112,109,H,REG,112,109,0
 401910059,2026-11-30,2026-11-30 01:30,2027,2,Golden State Warriors,LA Clippers,9,12,105,103,H,REG,105,103,0
 401910060,2026-11-30,2026-11-30 02:00,2027,2,Sacramento Kings,Minnesota Timberwolves,23,16,98,116,A,REG,98,116,0
+401910061,2026-12-01,2026-12-01 00:00,2027,2,Charlotte Hornets,Washington Wizards,30,27,115,103,H,REG,115,103,0
+401910062,2026-12-01,2026-12-01 00:00,2027,2,Detroit Pistons,Denver Nuggets,8,7,112,99,H,REG,112,99,0
+401910063,2026-12-01,2026-12-01 00:30,2027,2,Brooklyn Nets,Oklahoma City Thunder,17,25,101,109,A,REG,101,109,0
+401910064,2026-12-01,2026-12-01 00:30,2027,2,Houston Rockets,Los Angeles Lakers,10,13,110,105,H,REG,110,105,0
+401910065,2026-12-01,2026-12-01 01:00,2027,2,Dallas Mavericks,Boston Celtics,6,2,101,125,A,REG,101,125,0
+401910066,2026-12-01,2026-12-01 01:00,2027,2,Milwaukee Bucks,San Antonio Spurs,15,24,132,125,H,REG,132,125,0
+401910067,2026-12-01,2026-12-01 03:00,2027,2,Sacramento Kings,New Orleans Pelicans,23,3,105,113,A,REG,105,113,0
