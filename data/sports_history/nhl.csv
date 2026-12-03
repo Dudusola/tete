@@ -21022,3 +21022,6 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401892837,2026-12-02,2026-12-02 02:40,2027,2,Seattle Kraken,Dallas Stars,124292,9,2,4,A,REG,2,4,0
 401892838,2026-12-02,2026-12-02 03:00,2027,2,Anaheim Ducks,Minnesota Wild,25,30,4,5,A,OT,4,4,0
 401892839,2026-12-02,2026-12-02 03:00,2027,2,Los Angeles Kings,Vegas Golden Knights,8,37,4,3,H,SO,3,3,0
+401892840,2026-12-03,2026-12-03 00:30,2027,2,Montreal Canadiens,Tampa Bay Lightning,10,20,1,2,A,REG,1,2,0
+401892841,2026-12-03,2026-12-03 01:00,2027,2,St. Louis Blues,Pittsburgh Penguins,19,16,2,3,A,REG,2,3,0
+401892842,2026-12-03,2026-12-03 02:30,2027,2,Utah Mammoth,Winnipeg Jets,129764,28,6,5,H,SO,5,5,0
