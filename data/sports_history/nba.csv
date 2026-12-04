@@ -20818,3 +20818,6 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401910084,2026-12-03,2026-12-03 03:30,2027,2,LA Clippers,Minnesota Timberwolves,12,16,122,124,A,REG,122,124,0
 401910085,2026-12-03,2026-12-03 01:00,2027,2,Atlanta Hawks,Indiana Pacers,1,11,119,127,A,REG,119,127,0
 401910088,2026-12-03,2026-12-03 01:00,2027,2,San Antonio Spurs,Toronto Raptors,24,28,120,109,H,REG,120,109,0
+401910086,2026-12-04,2026-12-04 00:30,2027,2,Miami Heat,Washington Wizards,14,27,125,121,H,REG,125,121,0
+401910087,2026-12-04,2026-12-04 01:00,2027,2,Chicago Bulls,Cleveland Cavaliers,4,5,104,116,A,REG,104,116,0
+401910089,2026-12-04,2026-12-04 03:00,2027,2,Portland Trail Blazers,Utah Jazz,22,26,118,109,H,REG,118,109,0
