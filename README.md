@@ -177,3 +177,9 @@ live: two writers make two diverging track records. Point `DB_PATH` at a copy.
 - [DEPLOY.md](DEPLOY.md): hosting and secrets
 - [PRODUCT.md](PRODUCT.md): who the users are and the design direction
 - [docs/basketball.md](docs/basketball.md): the US-sports research notes
+
+## License
+
+The source code is released under the [MIT License](LICENSE). Third-party data
+(including match, odds and results data) and third-party assets remain subject
+to their owners' terms and are not covered by this licence.
