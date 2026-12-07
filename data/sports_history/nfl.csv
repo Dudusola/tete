@@ -4542,3 +4542,15 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401873086,2026-11-30,2026-11-30 01:20,2026,2,Cleveland Browns,Las Vegas Raiders,5,13,13,16,A,REG,13,16,0
 401873094,2026-12-01,2026-12-01 01:15,2026,2,Tampa Bay Buccaneers,Carolina Panthers,27,29,20,38,A,REG,20,38,0
 401873096,2026-12-04,2026-12-04 01:15,2026,2,Los Angeles Rams,Kansas City Chiefs,14,12,10,17,A,REG,10,17,0
+401873095,2026-12-06,2026-12-06 18:00,2026,2,New York Giants,San Francisco 49ers,19,25,23,33,A,REG,23,33,0
+401873097,2026-12-06,2026-12-06 18:00,2026,2,Cleveland Browns,Cincinnati Bengals,5,4,27,10,H,REG,27,10,0
+401873098,2026-12-06,2026-12-06 18:00,2026,2,Atlanta Falcons,Detroit Lions,1,8,12,20,A,REG,12,20,0
+401873099,2026-12-06,2026-12-06 18:00,2026,2,New Orleans Saints,Green Bay Packers,18,9,20,33,A,REG,20,33,0
+401873100,2026-12-06,2026-12-06 18:00,2026,2,Chicago Bears,Jacksonville Jaguars,3,30,27,9,H,REG,27,9,0
+401873101,2026-12-06,2026-12-06 18:00,2026,2,Tampa Bay Buccaneers,Los Angeles Chargers,27,24,20,12,H,REG,20,12,0
+401873102,2026-12-06,2026-12-06 18:00,2026,2,Tennessee Titans,Washington Commanders,10,28,27,20,H,REG,27,20,0
+401873103,2026-12-06,2026-12-06 21:05,2026,2,Denver Broncos,Miami Dolphins,7,15,41,10,H,REG,41,10,0
+401873104,2026-12-06,2026-12-06 21:05,2026,2,Arizona Cardinals,Philadelphia Eagles,22,21,39,38,H,REG,39,38,0
+401873105,2026-12-06,2026-12-06 21:25,2026,2,New England Patriots,Buffalo Bills,17,2,26,24,H,REG,26,24,0
+401873106,2026-12-06,2026-12-06 21:25,2026,2,Minnesota Vikings,Carolina Panthers,16,29,30,17,H,REG,30,17,0
+401873107,2026-12-07,2026-12-07 01:20,2026,2,Pittsburgh Steelers,Houston Texans,23,34,13,10,H,REG,13,10,0
