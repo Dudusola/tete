@@ -20832,3 +20832,7 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401937100,2026-12-07,2026-12-07 00:00,2027,2,Minnesota Timberwolves,LA Clippers,16,12,105,104,H,REG,105,104,0
 401937101,2026-12-07,2026-12-07 00:00,2027,2,Oklahoma City Thunder,Los Angeles Lakers,25,13,113,117,A,REG,113,117,0
 401937102,2026-12-07,2026-12-07 02:00,2027,2,Denver Nuggets,Sacramento Kings,7,23,115,102,H,REG,115,102,0
+401937103,2026-12-08,2026-12-08 00:00,2027,2,Indiana Pacers,Miami Heat,11,14,138,110,H,REG,138,110,0
+401937104,2026-12-08,2026-12-08 00:30,2027,2,Toronto Raptors,Charlotte Hornets,28,30,117,111,H,REG,117,111,0
+401937105,2026-12-08,2026-12-08 01:00,2027,2,Chicago Bulls,Brooklyn Nets,4,17,91,118,A,REG,91,118,0
+401937106,2026-12-08,2026-12-08 01:00,2027,2,New Orleans Pelicans,Golden State Warriors,3,9,119,120,A,REG,119,120,0
