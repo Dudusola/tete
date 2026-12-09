@@ -20836,3 +20836,5 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401937104,2026-12-08,2026-12-08 00:30,2027,2,Toronto Raptors,Charlotte Hornets,28,30,117,111,H,REG,117,111,0
 401937105,2026-12-08,2026-12-08 01:00,2027,2,Chicago Bulls,Brooklyn Nets,4,17,91,118,A,REG,91,118,0
 401937106,2026-12-08,2026-12-08 01:00,2027,2,New Orleans Pelicans,Golden State Warriors,3,9,119,120,A,REG,119,120,0
+401937079,2026-12-09,2026-12-09 00:00,2027,2,Atlanta Hawks,Boston Celtics,1,2,97,111,A,REG,97,111,0
+401937080,2026-12-09,2026-12-09 02:30,2027,2,Memphis Grizzlies,San Antonio Spurs,29,24,91,109,A,REG,91,109,0

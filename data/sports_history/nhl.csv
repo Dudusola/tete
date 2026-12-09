@@ -20862,7 +20862,7 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401892679,2026-11-09,2026-11-09 01:00,2027,2,Anaheim Ducks,Pittsburgh Penguins,25,16,5,2,H,REG,5,2,0
 401892680,2026-11-10,2026-11-10 01:00,2027,2,Edmonton Oilers,New York Rangers,6,13,3,1,H,REG,3,1,0
 401892681,2026-11-10,2026-11-10 02:30,2027,2,Vancouver Canucks,Philadelphia Flyers,22,15,1,3,A,REG,1,3,0
-401892682,2026-11-10,2026-11-10 03:00,2027,2,San Jose Sharks,New York Islanders,18,12,3,2,H,SO,2,2,0
+401892682,2026-11-10,2026-11-10 03:00,2027,2,San Jose Sharks,New York Islanders,18,12,3,2,H,,,,0
 401892683,2026-11-11,2026-11-11 00:00,2027,2,Toronto Maple Leafs,Colorado Avalanche,21,17,3,6,A,REG,3,6,0
 401892684,2026-11-11,2026-11-11 00:00,2027,2,Montreal Canadiens,Minnesota Wild,10,30,1,2,A,OT,1,1,0
 401892685,2026-11-11,2026-11-11 00:00,2027,2,Ottawa Senators,Washington Capitals,14,23,2,3,A,OT,2,2,0
@@ -20899,7 +20899,7 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401892714,2026-11-15,2026-11-15 00:00,2027,2,Washington Capitals,New Jersey Devils,23,11,4,7,A,REG,4,7,0
 401892715,2026-11-15,2026-11-15 00:00,2027,2,Columbus Blue Jackets,Philadelphia Flyers,29,15,3,4,A,REG,3,4,0
 401892716,2026-11-15,2026-11-15 00:00,2027,2,St. Louis Blues,Florida Panthers,19,26,1,4,A,REG,1,4,0
-401892717,2026-11-15,2026-11-15 01:00,2027,2,Dallas Stars,Buffalo Sabres,9,2,2,0,H,REG,2,0,0
+401892717,2026-11-15,2026-11-15 01:00,2027,2,Dallas Stars,Buffalo Sabres,9,2,2,0,H,,,,0
 401892718,2026-11-15,2026-11-15 02:00,2027,2,Utah Mammoth,San Jose Sharks,129764,18,5,6,A,SO,5,5,0
 401892719,2026-11-15,2026-11-15 03:00,2027,2,Anaheim Ducks,New York Islanders,25,12,2,6,A,REG,2,6,0
 401892720,2026-11-15,2026-11-15 03:00,2027,2,Los Angeles Kings,Calgary Flames,8,3,2,3,A,REG,2,3,0
@@ -20916,7 +20916,7 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401892731,2026-11-18,2026-11-18 00:00,2027,2,New York Islanders,Columbus Blue Jackets,12,29,5,1,H,REG,5,1,0
 401892732,2026-11-18,2026-11-18 00:00,2027,2,Philadelphia Flyers,Buffalo Sabres,15,2,4,3,H,REG,4,3,0
 401892733,2026-11-18,2026-11-18 00:30,2027,2,Chicago Blackhawks,Toronto Maple Leafs,4,21,6,3,H,REG,6,3,0
-401892734,2026-11-18,2026-11-18 01:00,2027,2,St. Louis Blues,Anaheim Ducks,19,25,8,6,H,REG,8,6,0
+401892734,2026-11-18,2026-11-18 01:00,2027,2,St. Louis Blues,Anaheim Ducks,19,25,8,6,H,,,,0
 401892735,2026-11-18,2026-11-18 01:00,2027,2,Minnesota Wild,Nashville Predators,30,27,7,3,H,REG,7,3,0
 401892736,2026-11-18,2026-11-18 00:00,2027,2,Winnipeg Jets,Ottawa Senators,28,14,1,2,A,REG,1,2,0
 401892737,2026-11-18,2026-11-18 03:00,2027,2,Vegas Golden Knights,Dallas Stars,37,9,3,4,A,OT,3,3,0
@@ -20993,7 +20993,7 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401892808,2026-11-28,2026-11-28 01:00,2027,2,Buffalo Sabres,Pittsburgh Penguins,2,16,3,6,A,REG,3,6,0
 401892809,2026-11-28,2026-11-28 01:00,2027,2,Edmonton Oilers,Seattle Kraken,6,124292,2,4,A,REG,2,4,0
 401892810,2026-11-28,2026-11-28 21:00,2027,2,Vegas Golden Knights,Montreal Canadiens,37,10,6,2,H,REG,6,2,0
-401892811,2026-11-28,2026-11-28 23:00,2027,2,Florida Panthers,Tampa Bay Lightning,26,20,1,2,A,REG,1,2,0
+401892811,2026-11-28,2026-11-28 23:00,2027,2,Florida Panthers,Tampa Bay Lightning,26,20,1,2,A,,,,0
 401892812,2026-11-29,2026-11-29 00:00,2027,2,Detroit Red Wings,Nashville Predators,5,27,2,3,A,REG,2,3,0
 401892813,2026-11-29,2026-11-29 00:00,2027,2,New Jersey Devils,Winnipeg Jets,11,28,2,1,H,REG,2,1,0
 401892814,2026-11-29,2026-11-29 00:00,2027,2,New York Rangers,Calgary Flames,13,3,1,0,H,REG,1,0,0
@@ -21063,3 +21063,13 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401892878,2026-12-08,2026-12-08 00:00,2027,2,Tampa Bay Lightning,Columbus Blue Jackets,20,29,2,3,A,SO,2,2,0
 401892879,2026-12-08,2026-12-08 00:00,2027,2,New York Rangers,New Jersey Devils,13,11,2,9,A,REG,2,9,0
 401892880,2026-12-08,2026-12-08 02:00,2027,2,Vancouver Canucks,Washington Capitals,22,23,2,4,A,REG,2,4,0
+401892881,2026-12-09,2026-12-09 00:00,2027,2,Montreal Canadiens,Vegas Golden Knights,10,37,3,5,A,REG,3,5,0
+401892882,2026-12-09,2026-12-09 00:00,2027,2,Ottawa Senators,Anaheim Ducks,14,25,6,1,H,REG,6,1,0
+401892883,2026-12-09,2026-12-09 00:00,2027,2,Florida Panthers,Boston Bruins,26,1,7,3,H,REG,7,3,0
+401892884,2026-12-09,2026-12-09 00:30,2027,2,Pittsburgh Penguins,Chicago Blackhawks,16,4,5,3,H,REG,5,3,0
+401892885,2026-12-09,2026-12-09 00:00,2027,2,Carolina Hurricanes,New York Rangers,7,13,6,0,H,REG,6,0,0
+401892886,2026-12-09,2026-12-09 01:00,2027,2,St. Louis Blues,Colorado Avalanche,19,17,5,2,H,REG,5,2,0
+401892887,2026-12-09,2026-12-09 00:00,2027,2,Winnipeg Jets,Philadelphia Flyers,28,15,4,3,H,REG,4,3,0
+401892888,2026-12-09,2026-12-09 01:00,2027,2,Calgary Flames,Nashville Predators,3,27,6,5,H,REG,6,5,0
+401892889,2026-12-09,2026-12-09 01:00,2027,2,Minnesota Wild,Edmonton Oilers,30,6,1,5,A,REG,1,5,0
+401892890,2026-12-09,2026-12-09 03:00,2027,2,San Jose Sharks,Seattle Kraken,18,124292,5,4,H,OT,4,4,0
