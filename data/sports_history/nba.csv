@@ -20851,3 +20851,5 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401937117,2026-12-11,2026-12-11 03:30,2027,2,LA Clippers,Houston Rockets,12,10,113,127,A,REG,113,127,0
 401938680,2026-12-11,2026-12-11 00:00,2027,2,Philadelphia 76ers,Detroit Pistons,20,8,93,110,A,REG,93,110,0
 401938765,2026-12-11,2026-12-11 01:00,2027,2,Dallas Mavericks,Portland Trail Blazers,6,22,129,95,H,REG,129,95,0
+401909456,2026-12-12,2026-12-12 01:00,2027,2,Boston Celtics,San Antonio Spurs,2,24,94,84,H,REG,94,84,1
+401910090,2026-12-12,2026-12-12 22:00,2027,2,Memphis Grizzlies,Milwaukee Bucks,29,15,136,103,H,REG,136,103,0
