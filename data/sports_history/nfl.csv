@@ -4556,3 +4556,17 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401873107,2026-12-07,2026-12-07 01:20,2026,2,Pittsburgh Steelers,Houston Texans,23,34,13,10,H,REG,13,10,0
 401873108,2026-12-08,2026-12-08 01:15,2026,2,Seattle Seahawks,Dallas Cowboys,26,6,36,10,H,REG,36,10,0
 401873109,2026-12-11,2026-12-11 01:15,2026,2,New England Patriots,Minnesota Vikings,17,16,9,10,A,REG,9,10,0
+401873110,2026-12-13,2026-12-13 18:00,2026,2,Cleveland Browns,Atlanta Falcons,5,1,27,13,H,REG,27,13,0
+401873111,2026-12-13,2026-12-13 18:00,2026,2,Miami Dolphins,Chicago Bears,15,3,23,29,A,REG,23,29,0
+401873112,2026-12-13,2026-12-13 18:00,2026,2,New York Jets,Denver Broncos,20,7,22,24,A,REG,22,24,0
+401873113,2026-12-13,2026-12-13 18:00,2026,2,Washington Commanders,Houston Texans,28,34,22,19,H,OT,19,19,0
+401873114,2026-12-13,2026-12-13 18:00,2026,2,Philadelphia Eagles,Indianapolis Colts,21,11,0,27,A,REG,0,27,0
+401873115,2026-12-13,2026-12-13 18:00,2026,2,Carolina Panthers,New Orleans Saints,29,18,52,35,H,REG,52,35,0
+401873116,2026-12-13,2026-12-13 18:00,2026,2,Baltimore Ravens,Tampa Bay Buccaneers,33,27,32,33,A,REG,32,33,0
+401873117,2026-12-13,2026-12-13 18:00,2026,2,Detroit Lions,Tennessee Titans,8,10,31,24,H,REG,31,24,0
+401873118,2026-12-13,2026-12-13 21:05,2026,2,Las Vegas Raiders,Los Angeles Chargers,13,24,18,41,A,REG,18,41,0
+401873119,2026-12-13,2026-12-13 18:00,2026,2,Cincinnati Bengals,Kansas City Chiefs,4,12,30,20,H,REG,30,20,0
+401873120,2026-12-13,2026-12-13 21:25,2026,2,San Francisco 49ers,Los Angeles Rams,25,14,27,12,H,REG,27,12,0
+401873121,2026-12-13,2026-12-13 21:25,2026,2,Seattle Seahawks,New York Giants,26,19,38,10,H,REG,38,10,0
+401873122,2026-12-14,2026-12-14 01:20,2026,2,Green Bay Packers,Buffalo Bills,9,2,37,40,A,REG,37,40,0
+401873123,2026-12-15,2026-12-15 01:15,2026,2,Jacksonville Jaguars,Pittsburgh Steelers,30,23,27,9,H,REG,27,9,0
