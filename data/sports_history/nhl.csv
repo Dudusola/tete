@@ -21113,3 +21113,12 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401892928,2026-12-15,2026-12-15 00:30,2027,2,Montreal Canadiens,Edmonton Oilers,10,6,4,1,H,REG,4,1,0
 401892929,2026-12-15,2026-12-15 02:00,2027,2,Colorado Avalanche,Utah Mammoth,17,129764,2,3,A,OT,2,2,0
 401892930,2026-12-15,2026-12-15 03:00,2027,2,San Jose Sharks,Vancouver Canucks,18,22,5,2,H,REG,5,2,0
+401892931,2026-12-16,2026-12-16 00:00,2027,2,Boston Bruins,Florida Panthers,1,26,4,3,H,OT,3,3,0
+401892932,2026-12-16,2026-12-16 00:00,2027,2,Buffalo Sabres,Calgary Flames,2,3,4,3,H,OT,3,3,0
+401892933,2026-12-16,2026-12-16 00:30,2027,2,Detroit Red Wings,Los Angeles Kings,5,8,3,0,H,REG,3,0,0
+401892934,2026-12-16,2026-12-16 00:00,2027,2,New Jersey Devils,New York Rangers,11,13,2,3,A,REG,2,3,0
+401892935,2026-12-16,2026-12-16 00:00,2027,2,Pittsburgh Penguins,Tampa Bay Lightning,16,20,6,2,H,REG,6,2,0
+401892936,2026-12-16,2026-12-16 00:00,2027,2,Columbus Blue Jackets,Carolina Hurricanes,29,7,2,8,A,REG,2,8,0
+401892937,2026-12-16,2026-12-16 01:00,2027,2,St. Louis Blues,Winnipeg Jets,19,28,1,2,A,SO,1,1,0
+401892938,2026-12-16,2026-12-16 01:00,2027,2,Nashville Predators,Seattle Kraken,27,124292,2,8,A,REG,2,8,0
+401892939,2026-12-16,2026-12-16 01:00,2027,2,Minnesota Wild,Toronto Maple Leafs,30,21,3,2,H,OT,2,2,0
