@@ -20907,3 +20907,7 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401910142,2026-12-19,2026-12-19 01:00,2027,2,Minnesota Timberwolves,Los Angeles Lakers,16,13,116,131,A,REG,116,131,0
 401910143,2026-12-19,2026-12-19 01:00,2027,2,New Orleans Pelicans,Sacramento Kings,3,23,112,123,A,REG,112,123,0
 401910144,2026-12-19,2026-12-19 01:00,2027,2,San Antonio Spurs,Chicago Bulls,24,4,107,111,A,REG,107,111,0
+401910145,2026-12-19,2026-12-19 23:00,2027,2,Charlotte Hornets,Portland Trail Blazers,30,22,108,119,A,OT,106,106,0
+401910146,2026-12-20,2026-12-20 00:00,2027,2,Atlanta Hawks,Orlando Magic,1,19,99,91,H,REG,99,91,0
+401910147,2026-12-20,2026-12-20 01:00,2027,2,Dallas Mavericks,Chicago Bulls,6,4,128,107,H,REG,128,107,0
+401910148,2026-12-20,2026-12-20 02:00,2027,2,Denver Nuggets,Los Angeles Lakers,7,13,106,114,A,REG,106,114,0
