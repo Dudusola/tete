@@ -4573,3 +4573,15 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401873124,2026-12-18,2026-12-18 01:15,2026,2,Los Angeles Chargers,San Francisco 49ers,24,25,21,31,A,REG,21,31,0
 401873125,2026-12-19,2026-12-19 22:00,2026,2,Philadelphia Eagles,Seattle Seahawks,21,26,17,25,A,REG,17,25,0
 401873126,2026-12-20,2026-12-20 01:20,2026,2,Buffalo Bills,Chicago Bears,2,3,34,28,H,REG,34,28,0
+401873127,2026-12-20,2026-12-20 18:00,2026,2,Washington Commanders,Atlanta Falcons,28,1,21,22,A,REG,21,22,0
+401873128,2026-12-20,2026-12-20 18:00,2026,2,Pittsburgh Steelers,Baltimore Ravens,23,33,13,13,D,OT,13,13,0
+401873129,2026-12-20,2026-12-20 18:00,2026,2,Carolina Panthers,Cincinnati Bengals,29,4,45,20,H,REG,45,20,0
+401873130,2026-12-20,2026-12-20 18:00,2026,2,New York Giants,Cleveland Browns,19,5,21,13,H,REG,21,13,0
+401873131,2026-12-20,2026-12-20 18:00,2026,2,Tennessee Titans,Indianapolis Colts,10,11,20,14,H,REG,20,14,0
+401873132,2026-12-20,2026-12-20 18:00,2026,2,Houston Texans,Jacksonville Jaguars,34,30,10,16,A,REG,10,16,0
+401873133,2026-12-20,2026-12-20 18:00,2026,2,Green Bay Packers,Miami Dolphins,9,15,28,7,H,REG,28,7,0
+401873134,2026-12-20,2026-12-20 18:00,2026,2,Tampa Bay Buccaneers,New Orleans Saints,27,18,20,32,A,REG,20,32,0
+401873135,2026-12-20,2026-12-20 21:05,2026,2,Arizona Cardinals,New York Jets,22,20,14,35,A,REG,14,35,0
+401873136,2026-12-20,2026-12-20 21:25,2026,2,Los Angeles Rams,Dallas Cowboys,14,6,30,23,H,REG,30,23,0
+401873137,2026-12-20,2026-12-20 21:25,2026,2,Las Vegas Raiders,Denver Broncos,13,7,30,31,A,REG,30,31,0
+401873138,2026-12-21,2026-12-21 01:20,2026,2,Minnesota Vikings,Detroit Lions,16,8,24,27,A,REG,24,27,0
