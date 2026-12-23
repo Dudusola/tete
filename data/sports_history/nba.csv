@@ -20931,3 +20931,6 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401910166,2026-12-22,2026-12-22 01:00,2027,2,San Antonio Spurs,Milwaukee Bucks,24,15,118,103,H,REG,118,103,0
 401910167,2026-12-22,2026-12-22 03:00,2027,2,Los Angeles Lakers,Indiana Pacers,13,11,109,108,H,REG,109,108,0
 401910168,2026-12-22,2026-12-22 03:30,2027,2,LA Clippers,Denver Nuggets,12,7,88,126,A,REG,88,126,0
+401910169,2026-12-23,2026-12-23 00:00,2027,2,Washington Wizards,Toronto Raptors,27,28,109,102,H,REG,109,102,0
+401910170,2026-12-23,2026-12-23 01:00,2027,2,Oklahoma City Thunder,Detroit Pistons,25,8,117,127,A,REG,117,127,0
+401910171,2026-12-23,2026-12-23 03:30,2027,2,Golden State Warriors,Dallas Mavericks,9,6,118,128,A,REG,118,128,0
