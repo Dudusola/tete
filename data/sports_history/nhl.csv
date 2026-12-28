@@ -21189,3 +21189,10 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401893002,2026-12-27,2026-12-27 03:00,2027,2,Calgary Flames,Vancouver Canucks,3,22,2,1,H,REG,2,1,0
 401893003,2026-12-27,2026-12-27 03:00,2027,2,Los Angeles Kings,Utah Mammoth,8,129764,4,0,H,REG,4,0,0
 401893004,2026-12-27,2026-12-27 03:00,2027,2,San Jose Sharks,Vegas Golden Knights,18,37,4,3,H,SO,3,3,0
+401893005,2026-12-27,2026-12-27 20:00,2027,2,Chicago Blackhawks,Philadelphia Flyers,4,15,3,1,H,REG,3,1,0
+401893006,2026-12-27,2026-12-27 23:00,2027,2,Columbus Blue Jackets,Edmonton Oilers,29,6,3,4,A,OT,3,3,0
+401893007,2026-12-27,2026-12-27 22:00,2027,2,St. Louis Blues,New York Rangers,19,13,2,4,A,REG,2,4,0
+401893008,2026-12-28,2026-12-28 00:00,2027,2,Montreal Canadiens,Dallas Stars,10,9,3,2,H,OT,2,2,0
+401893009,2026-12-28,2026-12-28 00:00,2027,2,New Jersey Devils,Boston Bruins,11,1,1,4,A,REG,1,4,0
+401893010,2026-12-28,2026-12-28 00:00,2027,2,New York Islanders,Ottawa Senators,12,14,2,1,H,REG,2,1,0
+401893011,2026-12-28,2026-12-28 01:00,2027,2,Anaheim Ducks,Colorado Avalanche,25,17,4,3,H,REG,4,3,0

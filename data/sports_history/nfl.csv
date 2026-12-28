@@ -4591,4 +4591,13 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401873142,2026-12-25,2026-12-25 21:30,2026,2,Denver Broncos,Buffalo Bills,7,2,20,24,A,REG,20,24,0
 401873143,2026-12-26,2026-12-26 01:15,2026,2,Seattle Seahawks,Los Angeles Rams,26,14,20,13,H,REG,20,13,0
 401873145,2026-12-26,2026-12-26 21:30,2026,2,Indianapolis Colts,Cincinnati Bengals,11,4,23,41,A,REG,23,41,0
+401873144,2026-12-27,2026-12-27 18:00,2026,2,Pittsburgh Steelers,Carolina Panthers,23,29,6,16,A,REG,6,16,0
+401873146,2026-12-27,2026-12-27 18:00,2026,2,Atlanta Falcons,Tampa Bay Buccaneers,1,27,9,26,A,REG,9,26,0
 401873147,2026-12-27,2026-12-27 01:00,2026,2,Minnesota Vikings,Washington Commanders,16,28,10,17,A,REG,10,17,0
+401873148,2026-12-27,2026-12-27 18:00,2026,2,New Orleans Saints,Arizona Cardinals,18,22,41,16,H,REG,41,16,0
+401873149,2026-12-27,2026-12-27 18:00,2026,2,Baltimore Ravens,Cleveland Browns,33,5,23,20,H,OT,20,20,0
+401873150,2026-12-27,2026-12-27 18:00,2026,2,Miami Dolphins,Los Angeles Chargers,15,24,20,22,A,REG,20,22,0
+401873151,2026-12-27,2026-12-27 18:00,2026,2,New York Jets,New England Patriots,20,17,34,0,H,REG,34,0,0
+401873152,2026-12-27,2026-12-27 21:05,2026,2,Las Vegas Raiders,Tennessee Titans,13,10,16,10,H,REG,16,10,0
+401873153,2026-12-27,2026-12-27 21:25,2026,2,Kansas City Chiefs,San Francisco 49ers,12,25,20,9,H,REG,20,9,0
+401873154,2026-12-28,2026-12-28 01:20,2026,2,Dallas Cowboys,Jacksonville Jaguars,6,30,24,30,A,REG,24,30,0
