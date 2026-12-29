@@ -20974,3 +20974,6 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401910204,2026-12-28,2026-12-28 01:30,2027,2,Golden State Warriors,Minnesota Timberwolves,9,16,105,104,H,REG,105,104,0
 401910205,2026-12-28,2026-12-28 02:00,2027,2,LA Clippers,Philadelphia 76ers,12,20,117,119,A,REG,117,119,0
 401910206,2026-12-28,2026-12-28 02:00,2027,2,Los Angeles Lakers,Memphis Grizzlies,13,29,110,98,H,REG,110,98,0
+401910207,2026-12-29,2026-12-29 00:30,2027,2,Toronto Raptors,New Orleans Pelicans,28,3,108,95,H,REG,108,95,0
+401910208,2026-12-29,2026-12-29 01:00,2027,2,Boston Celtics,Cleveland Cavaliers,2,5,134,120,H,REG,134,120,0
+401910209,2026-12-29,2026-12-29 02:00,2027,2,Phoenix Suns,Golden State Warriors,21,9,110,107,H,REG,110,107,0
