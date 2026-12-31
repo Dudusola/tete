@@ -21214,3 +21214,8 @@ event_id,date,kickoff_utc,season,season_type,home_team,away_team,home_id,away_id
 401893027,2026-12-30,2026-12-30 02:00,2027,2,Utah Mammoth,New Jersey Devils,129764,11,5,2,H,REG,5,2,0
 401893028,2026-12-30,2026-12-30 02:40,2027,2,Seattle Kraken,Philadelphia Flyers,124292,15,3,1,H,REG,3,1,0
 401893029,2026-12-30,2026-12-30 03:00,2027,2,Anaheim Ducks,Toronto Maple Leafs,25,21,2,5,A,REG,2,5,0
+401893030,2026-12-30,2026-12-30 21:00,2027,2,New York Islanders,Washington Capitals,12,23,2,4,A,REG,2,4,0
+401893031,2026-12-31,2026-12-31 00:00,2027,2,Florida Panthers,Buffalo Sabres,26,2,4,3,H,SO,3,3,0
+401893032,2026-12-31,2026-12-31 00:30,2027,2,Boston Bruins,Edmonton Oilers,1,6,1,4,A,REG,1,4,0
+401893033,2026-12-31,2026-12-31 02:30,2027,2,Vancouver Canucks,Seattle Kraken,22,124292,3,1,H,REG,3,1,0
+401893034,2026-12-31,2026-12-31 03:00,2027,2,Los Angeles Kings,Toronto Maple Leafs,8,21,3,2,H,REG,3,2,0
